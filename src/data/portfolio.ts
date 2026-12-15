@@ -8,7 +8,7 @@ export const personalInfo = {
   github: "https://github.com/pranjul-23",
   linkedin: "https://linkedin.com/in/pranjul-kumar-50b355132",
   summary:
-    "Frontend Technical Lead with 8.6+ years of experience building and scaling enterprise web applications in React, Next.js, and TypeScript[cite: 1]. Extensive experience collaborating with backend services and building end-to-end full-stack architectures with Node.js, Express, and MongoDB[cite: 1, 2].",
+    "Frontend Technical Lead with 8.6+ years of experience building and scaling enterprise web applications in React, Next.js, and TypeScript[cite: 1]. Extensive experience collaborating with backend services and building end-to-end full-stack architectures with Node.js, Express, and PostgresQL",
 };
 
 export const skills = {
@@ -34,7 +34,8 @@ export const skills = {
   "Backend & Infrastructure": [
     "Node.js",
     "Express.js",
-    "MongoDB / Mongoose",
+    "PostgresQL",
+    "SQL",
     "Redis",
     "Docker",
     "Nginx",
